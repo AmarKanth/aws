@@ -24,3 +24,14 @@ curl -X POST http://localhost:8000/predict \
     "num_support_calls": 3
   }'
 ```
+
++ DVC Setup (Data Version Control)
+```
+dvc init
+dvc remote add -d myremote s3://my-bucket/churn-model
+dvc add models/churn_model.pkl
+dvc push
+
+git add models/churn_model.pkl.dvc .dvc/ .gitignore
+git commit -m "Track model with DVC"
+```
