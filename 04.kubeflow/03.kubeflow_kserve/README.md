@@ -35,4 +35,5 @@ dvc push
 
 git add .
 git commit -m "Track model and data files"
+git push origin main
 ```
