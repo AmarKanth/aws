@@ -33,6 +33,6 @@ dvc add data/chrun_data.csv
 dvc add models/churn_model.pkl
 dvc push
 
-git add models/churn_model.pkl.dvc .dvc/ .gitignore
-git commit -m "Track model with DVC"
+git add .
+git commit -m "Track model and data files"
 ```
