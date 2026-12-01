@@ -37,3 +37,8 @@ git add .
 git commit -m "Track model and data files"
 git push origin main
 ```
+
++ Create the cluster
+```
+minikube start --cpus=4 --memory=12288
+```
