@@ -28,7 +28,7 @@ curl -X POST http://localhost:8000/predict \
 + DVC Setup (Data Version Control)
 ```
 dvc init
-dvc remote add -d myremote s3://my-bucket
+dvc remote add -d myremote s3://ml-cicd-amar
 dvc add data/chrun_data.csv
 dvc add models/churn_model.pkl
 dvc push
