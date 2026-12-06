@@ -68,5 +68,4 @@ kubectl get pods -n kserve
 + Setup kserve
 ```
 In serviceaccount.ymal provide AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY
-kubectl create namespace ml
 ```
