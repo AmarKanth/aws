@@ -74,4 +74,6 @@ kubectl apply -f k8s/inference.yaml
 
 kubectl get inferenceservice -n churn-model
 kubectl get inferenceservice churn-predictor -n churn-model -w
+
+aws s3 cp models/churn_model.pkl s3://ml-cicd-amar/models/churn_model.pkl
 ```
