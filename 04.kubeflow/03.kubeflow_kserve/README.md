@@ -68,5 +68,10 @@ kubectl get pods -n kserve
 + Setup kserve
 ```
 In serviceaccount.ymal provide AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY
+
 kubectl apply -f k8s/serviceaccount.yaml
+kubectl apply -f k8s/inference.yaml
+
+kubectl get inferenceservice -n churn-model
+kubectl get inferenceservice churn-predictor -n churn-model -w
 ```
