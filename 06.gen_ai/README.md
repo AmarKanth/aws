@@ -13,3 +13,8 @@ terraform init
 terraform plan
 terraform apply -auto-approve
 ```
+
++ clean up
+```
+terraform destroy -auto-approve
+```
