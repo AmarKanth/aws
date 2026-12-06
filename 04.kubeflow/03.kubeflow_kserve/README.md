@@ -64,3 +64,8 @@ helm install kserve oci://ghcr.io/kserve/charts/kserve \
 kubectl get crds
 kubectl get pods -n kserve
 ```
+
++ Setup kserve
+```
+In serviceaccount.ymal provide AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY
+```
