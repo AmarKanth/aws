@@ -60,4 +60,7 @@ helm install kserve oci://ghcr.io/kserve/charts/kserve \
   -n kserve \
   --set kserve.controller.deploymentMode=RawDeployment \
   --wait
+
+kubectl get crds
+kubectl get pods -n kserve
 ```
