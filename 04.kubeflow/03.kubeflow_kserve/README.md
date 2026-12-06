@@ -76,4 +76,5 @@ kubectl get inferenceservice -n churn-model
 kubectl get inferenceservice churn-predictor -n churn-model -w
 
 aws s3 cp models/churn_model.pkl s3://ml-cicd-amar/models/churn_model.pkl
+kubectl port-forward svc/churn-predictor-predictor 6009:80 --address 0.0.0.0 -n churn-model
 ```
